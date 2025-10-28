@@ -1,0 +1,107 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+body {
+    margin: 0;
+    background-color: #f8f9fa;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+        "form info"
+        "form table";
+    gap: 20px;
+    width: 90%;
+    max-width: 1200px;
+    margin-top: 40px;
+}
+
+.form-section {
+    grid-area: form;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+legend {
+    font-weight: bold;
+    color: #000000;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: 600;
+}
+
+input, select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+button {
+    margin-block: 15px;
+    background-color: #000000;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #ffffff;
+}
+
+.info-section {
+    background: #e7e7de;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+.info-section h3 {
+    margin-top: 0;
+    color: #000000;
+}
+
+.table-section {
+    grid-area: table;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.table-section h3 {
+    margin-bottom: 15px;
+    color: #000000;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #000000;
+    text-align: center;
+    padding: 8px;
+}
+
+th {
+    background-color: #ffffff;
+    color: rgb(9, 9, 9);
+}
+
+tr:nth-child(even) {
+    background-color: #fdfdfd;
+}
